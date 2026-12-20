@@ -1,0 +1,6 @@
+{
+  "name": "FORMA — Live 3D Gallery",
+  "description": "Interactive kinetic particle sculpture gallery featuring Orbit, Bloom, Wave, and Helix formations with Iris, Solar, Lagoon, and Aurora color themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
